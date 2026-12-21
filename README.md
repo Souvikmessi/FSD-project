@@ -156,10 +156,9 @@ responsive design.
 
 ## Author
 
-**Ritikesh Raj**\
-GitHub: [ritikesh11-design](https://github.com/ritikesh11-design)\
-LinkedIn:
-[ritikesh-raj](https://www.linkedin.com/in/ritikesh-raj-22b11b241/)
+**Souvik Modi**\
+GitHub: [https://github.com/Souvikmessi)\
+LinkedIn:https://www.linkedin.com/in/souvik-modi-91004031a/
 
 ------------------------------------------------------------------------
 
